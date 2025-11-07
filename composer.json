@@ -1,0 +1,22 @@
+{
+    "name": "controlador/almacenamiento",
+    "description": "Aplicación web para gestionar archivos de manera segura, con control de cuotas y roles.",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sebastian Montero",
+            "email": "admin@test.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "license": "MIT"
+}
